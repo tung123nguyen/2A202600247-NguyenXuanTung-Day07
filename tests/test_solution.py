@@ -25,6 +25,8 @@ _mock_embed = getattr(_m, '_mock_embed')
 FixedSizeChunker = getattr(_m, 'FixedSizeChunker')
 SentenceChunker = getattr(_m, 'SentenceChunker')
 RecursiveChunker = getattr(_m, 'RecursiveChunker')
+CustomChunker = getattr(_m, 'CustomChunker')
+CustomChunker2 = getattr(_m, 'CustomChunker2')
 ChunkingStrategyComparator = getattr(_m, 'ChunkingStrategyComparator')
 MockEmbedder = getattr(_m, 'MockEmbedder')
 template = _m
@@ -52,7 +54,7 @@ class TestProjectStructure(unittest.TestCase):
 class TestClassBasedInterfaces(unittest.TestCase):
 
     def test_chunker_classes_exist(self):
-        self.assertTrue(all([FixedSizeChunker, SentenceChunker, RecursiveChunker, ChunkingStrategyComparator]))
+        self.assertTrue(all([FixedSizeChunker, SentenceChunker, RecursiveChunker, CustomChunker, CustomChunker2, ChunkingStrategyComparator]))
 
     def test_mock_embedder_exists(self):
         embedder = MockEmbedder()

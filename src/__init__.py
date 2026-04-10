@@ -1,6 +1,8 @@
 from .agent import KnowledgeBaseAgent
 from .chunking import (
     ChunkingStrategyComparator,
+    CustomChunker,
+    CustomChunker2,
     FixedSizeChunker,
     RecursiveChunker,
     SentenceChunker,
@@ -23,6 +25,8 @@ __all__ = [
     "FixedSizeChunker",
     "SentenceChunker",
     "RecursiveChunker",
+    "CustomChunker",
+    "CustomChunker2",
     "ChunkingStrategyComparator",
     "compute_similarity",
     "EmbeddingStore",
